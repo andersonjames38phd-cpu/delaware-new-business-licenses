@@ -1,0 +1,44 @@
+[
+  {
+    "businessName": "TNT ENERGY SOLUTIONS LLC",
+    "tradeName": "TNT ENERGY SOLUTIONS LLC",
+    "category": "Resident Contractor",
+    "licenseNumber": "2026717963",
+    "licenseStartDate": "2026-12-07",
+    "licenseEndDate": "2026-12-31",
+    "isNewLicense": true,
+    "city": "Newark",
+    "state": "DE",
+    "zip": "19711",
+    "country": "United States",
+    "isOutOfState": false
+  },
+  {
+    "businessName": "VALLE PROPERTIES MANAGEMENT LLC",
+    "tradeName": "VALLE PROPERTIES MANAGEMENT LLC",
+    "category": "Resident Contractor",
+    "licenseNumber": "2026718893",
+    "licenseStartDate": "2026-12-02",
+    "licenseEndDate": "2026-12-31",
+    "isNewLicense": true,
+    "city": "Lincoln",
+    "state": "DE",
+    "zip": "19960",
+    "country": "United States",
+    "isOutOfState": false
+  },
+  {
+    "businessName": "CARLENE THOMAS CONSULTING, LLC",
+    "tradeName": "CARLENE THOMAS CONSULTING, LLC",
+    "category": "Non-Resident Contractor",
+    "licenseNumber": "2026718885",
+    "licenseStartDate": "2026-12-02",
+    "licenseEndDate": "2026-12-31",
+    "isNewLicense": true,
+    "city": "Dover",
+    "state": "DE",
+    "zip": "19901",
+    "country": "United States",
+    "isOutOfState": false
+  }
+]
